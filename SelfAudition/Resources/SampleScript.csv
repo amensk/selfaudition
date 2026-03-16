@@ -1,0 +1,7 @@
+character,text,cue,pre_delay_ms,post_delay_ms
+READER,"I read for Sam. Let's begin when you're ready.",auto,0,400
+SAM,"I didn't call you because I was scared.",auto,0,250
+READER,"Scared of what?",auto,150,200
+SAM,"Of hearing the answer out loud.",auto,0,300
+READER,"Then say it now.",auto,150,200
+SAM,"I never stopped loving you.",auto,0,600
